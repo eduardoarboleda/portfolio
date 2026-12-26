@@ -226,10 +226,10 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 <nav class="nav" aria-label="Main">
   <div class="nav-pill">
     <a class="brand" href="#top"><span class="mark" aria-hidden="true">EA</span><span class="full">Eduardo Arboleda</span></a>
-    <a class="link" href="#integrations">Integrations</a>
     <a class="link opt" href="#about">About</a>
     <a class="link opt" href="#stack">Stack</a>
     <a class="link" href="#work">Work</a>
+    <a class="link" href="#integrations">Integrations</a>
     <a class="link" href="#contact">Contact</a>
     <button class="theme-btn" type="button" id="theme-toggle" aria-label="Switch between light and dark mode">
       <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -241,7 +241,7 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 <header class="hero" id="top">
   <div class="wrap">
     <span class="badge"><span class="pill">Available</span>Open to backend developer roles</span>
-    <h1>Eduardo<br><span class="grad">Arboleda</span></h1>
+    <h1>Eduardo<br><span class="grad">Arboleda</span><span class="serif">.</span></h1>
     <p class="lede">Backend developer who <strong>solves the problems behind the screen</strong>. I build secure, reliable integrations that keep payments, data and orders flowing safely between systems.</p>
     <div class="cta">
       <a class="btn btn-primary" href="#work">See selected work <span class="arr" aria-hidden="true">→</span></a>
@@ -249,62 +249,6 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
     </div>
   </div>
 </header>
-
-<section class="block" id="integrations" style="padding-top: 0">
-  <div class="wrap">
-    <div class="sec-top">
-      <span class="eyebrow mono">Integrations</span>
-      <h2 class="sec-title">One order, <span class="serif">every system</span> it touches.</h2>
-      <p class="sec-sub">Payment gateways, tax engines and warehouse platforms I've connected to storefronts and back-office systems.</p>
-    </div>
-    <div class="bento">
-      <div class="cell c-term" role="img" aria-label="Illustration: an order request passing through tax, payment, database and shipping integrations">
-        <div class="term-bar"><span class="lights"><i></i><i></i><i></i></span><span>~/orders · tail -f order.log</span></div>
-        <div class="term-body">
-          <div class="ln"><span class="t">09:41:02</span>  <span class="m">POST</span>  /checkout              <span class="c">cart_id=8f2c</span></div>
-          <div class="ln"><span class="t">09:41:02</span>  <span class="k">avatax</span>   tax.calculate        <span class="ok">200 OK</span></div>
-          <div class="ln"><span class="t">09:41:03</span>  <span class="k">stripe</span>   charges.create       <span class="ok">200 OK</span></div>
-          <div class="ln"><span class="t">09:41:03</span>  <span class="k">mysql</span>    orders.insert        <span class="ok">committed</span></div>
-          <div class="ln"><span class="t">09:41:04</span>  <span class="k">shipstn</span>  orders.createorder   <span class="ok">200 OK</span></div>
-          <div class="ln"><span class="t">09:41:04</span>  <span class="k">mailer</span>   receipt.send         <span class="ok">queued</span></div>
-          <div class="ln"> </div>
-          <div class="ln"><span class="c">// one order, four systems, zero manual steps</span> <span class="cursor" aria-hidden="true"></span></div>
-        </div>
-        <div class="term-foot">Illustrative flow built from the integrations on this page</div>
-      </div>
-      <div class="cell c-pay">
-        <div class="step mono"><span>payment</span></div>
-        <h3>Payments</h3>
-        <p>Card and wallet gateways, from charge to refund.</p>
-        <div class="chips"><span class="chip">Stripe</span><span class="chip">PayPal</span><span class="chip">NMI</span><span class="chip">Nexio</span><span class="chip">Authorize.net</span></div>
-      </div>
-      <div class="cell c-tax">
-        <div class="step mono"><span>compliance</span></div>
-        <h3>Sales tax</h3>
-        <p>Real-time tax calculation at checkout.</p>
-        <div class="chips"><span class="chip">AvaTax (Avalara)</span><span class="chip">SOVOS</span></div>
-      </div>
-      <div class="cell c-cart">
-        <div class="step mono"><span>storefront</span></div>
-        <h3>Cart &amp; catalog</h3>
-        <p>Storefronts and order data on proven platforms.</p>
-        <div class="chips"><span class="chip">OpenCart</span><span class="chip">WordPress</span><span class="chip">Laravel</span></div>
-      </div>
-      <div class="cell c-ship">
-        <div class="step mono"><span>fulfillment</span></div>
-        <h3>Shipping &amp; warehouse</h3>
-        <p>Orders pushed to fulfillment automatically.</p>
-        <div class="chips"><span class="chip">ShipStation</span><span class="chip">CartRover</span></div>
-      </div>
-      <div class="cell c-social">
-        <div class="step mono"><span>engagement</span></div>
-        <h3>Social media APIs</h3>
-        <p>Social platforms connected to the storefront and back office.</p>
-        <div class="chips"><span class="chip">Social APIs</span></div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section class="block" id="about">
   <div class="wrap about">
@@ -379,6 +323,62 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   </div>
 </section>
 
+<section class="block" id="integrations">
+  <div class="wrap">
+    <div class="sec-top">
+      <span class="eyebrow mono">Integrations</span>
+      <h2 class="sec-title">One order, <span class="serif">every system</span> it touches.</h2>
+      <p class="sec-sub">Payment gateways, tax engines and warehouse platforms I've connected to storefronts and back-office systems.</p>
+    </div>
+    <div class="bento">
+      <div class="cell c-term" role="img" aria-label="Illustration: an order request passing through tax, payment, database and shipping integrations">
+        <div class="term-bar"><span class="lights"><i></i><i></i><i></i></span><span>~/orders · tail -f order.log</span></div>
+        <div class="term-body">
+          <div class="ln"><span class="t">09:41:02</span>  <span class="m">POST</span>  /checkout              <span class="c">cart_id=8f2c</span></div>
+          <div class="ln"><span class="t">09:41:02</span>  <span class="k">avatax</span>   tax.calculate        <span class="ok">200 OK</span></div>
+          <div class="ln"><span class="t">09:41:03</span>  <span class="k">stripe</span>   charges.create       <span class="ok">200 OK</span></div>
+          <div class="ln"><span class="t">09:41:03</span>  <span class="k">mysql</span>    orders.insert        <span class="ok">committed</span></div>
+          <div class="ln"><span class="t">09:41:04</span>  <span class="k">shipstn</span>  orders.createorder   <span class="ok">200 OK</span></div>
+          <div class="ln"><span class="t">09:41:04</span>  <span class="k">mailer</span>   receipt.send         <span class="ok">queued</span></div>
+          <div class="ln"> </div>
+          <div class="ln"><span class="c">// one order, four systems, zero manual steps</span> <span class="cursor" aria-hidden="true"></span></div>
+        </div>
+        <div class="term-foot">Illustrative flow built from the integrations on this page</div>
+      </div>
+      <div class="cell c-pay">
+        <div class="step mono"><span>payment</span></div>
+        <h3>Payments</h3>
+        <p>Card and wallet gateways, from charge to refund.</p>
+        <div class="chips"><span class="chip">Stripe</span><span class="chip">PayPal</span><span class="chip">NMI</span><span class="chip">Nexio</span><span class="chip">Authorize.net</span></div>
+      </div>
+      <div class="cell c-tax">
+        <div class="step mono"><span>compliance</span></div>
+        <h3>Sales tax</h3>
+        <p>Real-time tax calculation at checkout.</p>
+        <div class="chips"><span class="chip">AvaTax (Avalara)</span><span class="chip">SOVOS</span></div>
+      </div>
+      <div class="cell c-cart">
+        <div class="step mono"><span>storefront</span></div>
+        <h3>Cart &amp; catalog</h3>
+        <p>Storefronts and order data on proven platforms.</p>
+        <div class="chips"><span class="chip">OpenCart</span><span class="chip">WordPress</span><span class="chip">Laravel</span></div>
+      </div>
+      <div class="cell c-ship">
+        <div class="step mono"><span>fulfillment</span></div>
+        <h3>Shipping &amp; warehouse</h3>
+        <p>Orders pushed to fulfillment automatically.</p>
+        <div class="chips"><span class="chip">ShipStation</span><span class="chip">CartRover</span></div>
+      </div>
+      <div class="cell c-social">
+        <div class="step mono"><span>engagement</span></div>
+        <h3>Social media APIs</h3>
+        <p>Social platforms connected to the storefront and back office.</p>
+        <div class="chips"><span class="chip">Social APIs</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="contact" style="padding-top: 0">
   <div class="wrap">
     <div class="contact">
@@ -389,7 +389,7 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
       </div>
       <dl>
         <div class="item"><dt>Email</dt><dd><a href="mailto:eduardo_arboleda@umindanao.edu.ph">eduardo_arboleda@umindanao.edu.ph</a><button class="copy" type="button" id="copy-email" data-copy="eduardo_arboleda@umindanao.edu.ph">Copy</button></dd></div>
-        <div class="item"><dt>Phone</dt><dd><a href="tel:+639231662355">+63 976 368 0741</a><button class="copy" type="button" id="copy-phone" data-copy="+639231662355">Copy</button></dd></div>
+        <div class="item"><dt>Phone</dt><dd><a href="tel:+639231662355">+63 923 166 2355</a><button class="copy" type="button" id="copy-phone" data-copy="+639231662355">Copy</button></dd></div>
         <div class="item"><dt>Based in</dt><dd>Philippines · UTC+8</dd></div>
       </dl>
     </div>
