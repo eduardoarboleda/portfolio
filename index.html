@@ -85,7 +85,8 @@ p { margin: 0; }
 @media (max-width: 600px) { .nav-pill a.opt { display: none; } .brand .full { display: none; } }
 
 /* Hero */
-.hero { position: relative; padding: clamp(72px, 11vw, 132px) 0 clamp(56px, 7vw, 88px); overflow: hidden; margin-top: -64px; padding-top: calc(clamp(72px, 11vw, 132px) + 64px); }
+.hero { position: relative; overflow: hidden; margin-top: -64px; padding: calc(64px + 48px) 0 48px; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; }
+.hero .wrap { width: 100%; }
 .hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 56px 56px; mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%); -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%); opacity: .7; pointer-events: none; }
 .hero::after { content: ""; position: absolute; width: 900px; height: 600px; left: 50%; top: -220px; transform: translateX(-50%); background: radial-gradient(closest-side, var(--glow), transparent); pointer-events: none; animation: drift 14s ease-in-out infinite alternate; }
 @keyframes drift { from { transform: translateX(-56%) scale(1); } to { transform: translateX(-44%) scale(1.08); } }
